@@ -1,0 +1,5 @@
+specialization: filesystem
+defaultBehavior:
+  onRejection: retry
+  maxRetries: 3
+# valveBypass: true  # dev/test only — NEVER in production
